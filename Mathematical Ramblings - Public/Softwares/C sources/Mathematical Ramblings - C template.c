@@ -3,7 +3,7 @@
 
 // Comunicar erro: "a.vandre.g@gmail.com". 
 
-// Licença de uso: Atribuição-NãoComercial-CompartilhaIgual (CC BY-NC-SA).
+// Licença de uso: Atribuição (CC BY).
 
 // Última atualização: ...
 
