@@ -4,7 +4,7 @@
 
 // Comunicar erro: "a.vandre.g@gmail.com".
 
-// Licença de uso: Atribuição-NãoComercial-CompartilhaIgual (CC BY-NC-SA).
+// Licença de uso: Atribuição (CC BY).
 
 disp ("Projeto Mathematical Ramblings (http://bit.ly/mathematicalrambings).")
 disp ("Script Scilab triângulos pitagóricos.")
